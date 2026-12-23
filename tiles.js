@@ -91,4 +91,11 @@ export const TILES = [
     href: "https://elis-john-vocab.vercel.app/",
     corners: [[412, 67], [480, 69], [484, 114], [418, 115]],
   },
+  {
+    emoji: "👀",
+    title: "Peek!",
+    blurb: "A family photo guessing game: name the photo as it's revealed square by square.",
+    href: "https://peek-photo-game.vercel.app",
+    corners: [[314, 595], [385, 567], [389, 602], [320, 632]],
+  },
 ];

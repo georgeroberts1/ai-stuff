@@ -84,4 +84,11 @@ export const TILES = [
     href: "https://song-fade.vercel.app/",
     corners: [[341, 180], [416, 175], [419, 220], [347, 228]],
   },
+  {
+    emoji: "📖",
+    title: "Every Word They've Said",
+    blurb: "How much of English have Elis James and John Robins used on air? Every word, counted.",
+    href: "https://elis-john-vocab.vercel.app/",
+    corners: [[412, 67], [480, 69], [484, 114], [418, 115]],
+  },
 ];
